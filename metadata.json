@@ -1,0 +1,6 @@
+{
+  "name": "Habitforge",
+  "description": "Offline-first, privacy-focused gamified Android habit tracker with XP, levels, streaks, private quit habits, WorkManager reminders, and local JSON backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Habitforge</string>
+    <string name="notification_channel_name">Daily Habit Reminders</string>
+    <string name="notification_channel_description">Local on-device reminders for your daily habits. Skipped when already completed today.</string>
+
+    <string name="nav_today">Today</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="add_habit_cd">Add habit</string>
+    <string name="privacy_lock_enable_cd">Hide private quit habit names</string>
+    <string name="privacy_lock_disable_cd">Show private quit habit names</string>
+    <string name="habit_check_done_cd">Completed today</string>
+    <string name="habit_check_mark_cd">Mark completed today</string>
+    <string name="private_habit_masked">Private habit</string>
+    <string name="private_badge">PRIVATE</string>
+    <string name="neutral_reset_message">Day 0, start again.</string>
+
+    <string name="empty_habits_title">Forge your first habit</string>
+    <string name="empty_habits_body">Pick a Build template, track a private Quit goal, or create a custom habit. Everything stays on your phone.</string>
+    <string name="empty_habits_action">Add Habit</string>
+
+    <string name="section_build">BUILD HABITS</string>
+    <string name="section_quit">QUIT HABITS (PRIVATE)</string>
+
+    <string name="action_relapse">Relapse</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_export_backup">Export JSON</string>
+    <string name="action_import_backup">Import JSON</string>
+    <string name="action_allow_notifications">Enable Notifications</string>
+
+    <string name="backup_export_success">Local backup exported.</string>
+    <string name="backup_export_failed">Could not export backup.</string>
+    <string name="backup_import_success">Backup restored on device.</string>
+    <string name="backup_import_failed">Invalid backup file. Nothing was changed.</string>
+</resources>
